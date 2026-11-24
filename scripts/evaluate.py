@@ -36,18 +36,25 @@ BINS = {"0-20": 0.2, "20-40": 0.4, "40-60": 0.6, "60-80": 0.8, "80-100": 1.0}  #
 RUN = re.compile(r"(yolo11s|yolo26s|rfdetrs)_(R1|R2)_(c60|c1)_s(\d+)")
 
 
-def match(
+def assign(
     gt: np.ndarray, gt_cls: np.ndarray, dt: np.ndarray, dt_cls: np.ndarray, scores: np.ndarray, same_class: bool
 ) -> np.ndarray:
-    """Which objects a greedy matching by descending score finds; boxes are COCO [x, y, w, h]."""
-    hit = np.zeros(len(gt), bool)
+    """Index of the box that takes each object (-1: none), greedy by descending score; boxes are COCO [x, y, w, h]."""
+    taken = np.full(len(gt), -1)
     if len(gt) and len(dt):
         ious = np.asarray(M.iou(dt, gt, [0] * len(gt)))  # (boxes, objects)
         for d in np.argsort(-scores, kind="stable"):
-            free = ~hit & (ious[d] >= IOU) & ((gt_cls == dt_cls[d]) | (not same_class))
+            free = (taken < 0) & (ious[d] >= IOU) & ((gt_cls == dt_cls[d]) | (not same_class))
             if free.any():
-                hit[np.flatnonzero(free)[ious[d, free].argmax()]] = True
-    return hit
+                taken[np.flatnonzero(free)[ious[d, free].argmax()]] = d
+    return taken
+
+
+def match(
+    gt: np.ndarray, gt_cls: np.ndarray, dt: np.ndarray, dt_cls: np.ndarray, scores: np.ndarray, same_class: bool
+) -> np.ndarray:
+    """Which objects the greedy matching finds."""
+    return assign(gt, gt_cls, dt, dt_cls, scores, same_class) >= 0
 
 
 def check_match() -> None:
