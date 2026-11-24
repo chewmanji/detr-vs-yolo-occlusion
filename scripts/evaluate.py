@@ -1,8 +1,8 @@
-"""Evaluate predictions on test A: COCO mAP and recall per occlusion bin (Plan.md, section 7).
+"""Evaluate predictions on test A or B: COCO mAP and recall per occlusion bin (Plan.md, section 7).
 
-Input: pred_test_a*.json files that predict.py writes into run folders; the folder name gives the run and its
+Input: pred_test_*.json files that predict.py writes into run folders; the folder name gives the run and its
 label mode. Columns per file:
-  nms              whether boxes went through NMS: YOLO11, and YOLO26 in pred_test_a_nms.json
+  nms              whether boxes went through NMS: YOLO11, and YOLO26 in pred_test_*_nms.json
   map50_95, map50  pycocotools at maxDets 100; class-aware for c60, class-agnostic for c1
   any_<group>      Recall_any: share of objects matched by a box of any class
   cls_<group>      Recall_cls: the same with boxes of the right class only (c60 runs)
@@ -10,10 +10,13 @@ Matching is greedy by descending score: a box takes the unmatched object it over
 one box finds at most one object. Every saved box counts (score >= 0.001), so this is recall without a
 confidence threshold; the operating point at precision 0.90 is added in stage 5.
 Groups: all objects; non-truncated objects by occlusion 0-20/20-40/40-60/60-80/80-100% (a bin includes its
-upper edge, 0% is in 0-20); truncated objects. Objects without an amodal annotation are only in "all".
+upper edge, 0% is in 0-20); truncated objects. Objects without an amodal annotation are only in "all". A group
+with no objects (in test B: 80-100% and truncated) gets no columns.
 
 Usage: uv run python scripts/evaluate.py RUN_DIR/pred_test_a.json ... [--gt data/d2s_yolo/test_a_gt.json]
        [--out results/test_a.csv]
+       uv run python scripts/evaluate.py RUN_DIR/pred_test_b.json ... --gt data/d2s_yolo/test_b_gt.json
+       --out results/test_b.csv
 """
 
 import argparse
@@ -100,7 +103,7 @@ def groups(anns: list[dict[str, Any]]) -> dict[str, np.ndarray]:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("preds", type=Path, nargs="+", help="pred_test_a*.json files in run folders")
+    ap.add_argument("preds", type=Path, nargs="+", help="pred_test_*.json files in run folders")
     ap.add_argument("--gt", type=Path, default=Path("data/d2s_yolo/test_a_gt.json"))
     ap.add_argument("--out", type=Path, default=Path("results/test_a.csv"))
     args = ap.parse_args()
@@ -108,7 +111,7 @@ def main() -> None:
 
     gt = json.loads(args.gt.read_text())
     anns = gt["annotations"]
-    masks = groups(anns)
+    masks = {g: m for g, m in groups(anns).items() if m.any()}
     gt_box = np.array([a["bbox"] for a in anns], float)
     gt_cls = np.array([a["category_id"] for a in anns])
     objects: collections.defaultdict[int, list[int]] = collections.defaultdict(list)

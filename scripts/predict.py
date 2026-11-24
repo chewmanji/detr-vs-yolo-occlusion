@@ -1,12 +1,12 @@
-"""Predict test A with the final weights of a run and save COCO results JSON for evaluate.py.
+"""Predict test A or B with the final weights of a run and save COCO results JSON for evaluate.py.
 
-Writes <run dir>/pred_test_a.json: a list of {image_id, category_id, bbox [x, y, w, h], score} in the pixel
-coordinates of test_a_gt.json, the top 100 boxes per image with score >= 0.001. category_id = class index + 1,
-so c1 runs always give 1. YOLO26 runs also write pred_test_a_nms.json: the same weights through the
-one-to-many head with NMS (pred_test_a.json is the end-to-end head without NMS). Ultralytics NMS uses its
+Writes <run dir>/pred_test_<a|b>.json: a list of {image_id, category_id, bbox [x, y, w, h], score} in the pixel
+coordinates of the test's ground truth, the top 100 boxes per image with score >= 0.001. category_id = class
+index + 1, so c1 runs always give 1. YOLO26 runs also write pred_test_<a|b>_nms.json: the same weights through
+the one-to-many head with NMS (the plain file is the end-to-end head without NMS). Ultralytics NMS uses its
 defaults: IoU 0.7, per class.
 
-Usage: uv run python scripts/predict.py runs/yolo26s_R1_c60_s0 [--data data/d2s_yolo]
+Usage: uv run python scripts/predict.py runs/yolo26s_R1_c60_s0 [--test {a,b}] [--data data/d2s_yolo]
 """
 
 import argparse
@@ -37,12 +37,14 @@ def to_coco(image_id: int, xyxy: np.ndarray, scores: np.ndarray, classes: np.nda
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("run_dir", type=Path, help="a run folder written by train.py")
+    ap.add_argument("--test", choices=["a", "b"], default="a")
     ap.add_argument("--data", type=Path, default=Path("data/d2s_yolo"))
     args = ap.parse_args()
 
-    gt = json.loads((args.data / "test_a_gt.json").read_text())
+    gt = json.loads((args.data / f"test_{args.test}_gt.json").read_text())
     ids = {i["file_name"]: i["id"] for i in gt["images"]}
-    image_dir = args.data / "c60/test/images"  # c1 has the same images
+    image_dir = args.data / ("c60/test/images" if args.test == "a" else "test_b/images")  # c1 has the same images
+    plain, with_nms = f"pred_test_{args.test}.json", f"pred_test_{args.test}_nms.json"
     images = [str(image_dir / name) for name in ids]
     model = args.run_dir.name.split("_")[0]
     outputs: dict[str, list[dict[str, Any]]] = {}
@@ -60,7 +62,7 @@ def main() -> None:
             for path, d in zip(batch, dets, strict=True):
                 assert isinstance(d, Detections) and d.confidence is not None and d.class_id is not None
                 preds += to_coco(ids[Path(path).name], d.xyxy, d.confidence, d.class_id)
-        outputs["pred_test_a.json"] = preds
+        outputs[plain] = preds
     else:
         from ultralytics import YOLO
         from ultralytics.engine.results import Results
@@ -68,8 +70,8 @@ def main() -> None:
         assert model in {"yolo11s", "yolo26s"}, args.run_dir
         yolo = YOLO(args.run_dir / "weights/last.pt")
         # nms=False selects YOLO26's end-to-end head; None and True its one-to-many head with NMS
-        variants = {"pred_test_a.json": False, "pred_test_a_nms.json": True} if model == "yolo26s" else {}
-        for name, nms in (variants or {"pred_test_a.json": None}).items():
+        variants = {plain: False, with_nms: True} if model == "yolo26s" else {plain: None}
+        for name, nms in variants.items():
             preds = []
             # a folder, not the list of paths: ultralytics loads a list into memory as one batch
             for r in yolo.predict(
