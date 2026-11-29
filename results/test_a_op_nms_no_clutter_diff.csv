@@ -1,0 +1,433 @@
+a,b,group,diff,lo,hi
+rfdetrs,yolo11s,0%,0.1535,0.0693,0.2388
+rfdetrs,yolo11s,all,0.1968,0.1203,0.2771
+rfdetrs,yolo11s,0-20,0.1572,0.0849,0.238
+rfdetrs,yolo11s,20-40,0.296,0.1492,0.4441
+rfdetrs,yolo11s,40-60,0.0789,-0.0066,0.2175
+rfdetrs,yolo11s,60-80,0.1373,0.0667,0.2857
+rfdetrs,yolo11s,80-100,0.0,0.0,0.0
+rfdetrs,yolo11s,truncated,0.3347,0.2222,0.4357
+rfdetrs,yolo11s,all no clutter,0.1664,0.0857,0.2518
+rfdetrs,yolo11s,0-20 no clutter,0.1445,0.0681,0.231
+rfdetrs,yolo11s,20-40 no clutter,0.1392,-0.0774,0.3171
+rfdetrs,yolo11s,40-60 no clutter,0.0377,-0.0333,0.1667
+rfdetrs,yolo11s,0-20 wo_occlusion,0.0417,0.0039,0.1096
+rfdetrs,yolo11s,20-40 wo_occlusion,nan,nan,nan
+rfdetrs,yolo11s,40-60 wo_occlusion,nan,nan,nan
+rfdetrs,yolo11s,0-20 occlusion,0.1236,0.0484,0.2257
+rfdetrs,yolo11s,20-40 occlusion,0.1949,-0.0987,0.4
+rfdetrs,yolo11s,40-60 occlusion,0.0465,-0.0402,0.1975
+rfdetrs,yolo11s,0-20 clutter,0.266,0.1545,0.3634
+rfdetrs,yolo11s,20-40 clutter,0.3728,0.1899,0.5723
+rfdetrs,yolo11s,40-60 clutter,0.1739,-0.016,0.6667
+rfdetrs,yolo11s,0-20 random_background_wo_clutter,0.3964,0.2421,0.5153
+rfdetrs,yolo11s,20-40 random_background_wo_clutter,0.4167,0.1667,0.75
+rfdetrs,yolo11s,40-60 random_background_wo_clutter,nan,nan,nan
+rfdetrs,yolo11s,0-20 other,-0.0665,-0.1459,-0.0057
+rfdetrs,yolo11s,20-40 other,-0.0758,-0.5,0.0
+rfdetrs,yolo11s,40-60 other,0.0,0.0,0.0
+rfdetrs,yolo26s_e2e,0%,0.0323,-0.0105,0.0779
+rfdetrs,yolo26s_e2e,all,0.0353,-0.0021,0.0729
+rfdetrs,yolo26s_e2e,0-20,0.0213,-0.0164,0.0615
+rfdetrs,yolo26s_e2e,20-40,0.0445,-0.0855,0.1787
+rfdetrs,yolo26s_e2e,40-60,-0.0482,-0.1392,0.0678
+rfdetrs,yolo26s_e2e,60-80,0.1961,0.0333,0.4286
+rfdetrs,yolo26s_e2e,80-100,0.0,0.0,0.0
+rfdetrs,yolo26s_e2e,truncated,0.0904,0.0206,0.1592
+rfdetrs,yolo26s_e2e,all no clutter,0.0241,-0.0181,0.0659
+rfdetrs,yolo26s_e2e,0-20 no clutter,0.0192,-0.021,0.06
+rfdetrs,yolo26s_e2e,20-40 no clutter,-0.1465,-0.291,-0.0263
+rfdetrs,yolo26s_e2e,40-60 no clutter,-0.0252,-0.136,0.1273
+rfdetrs,yolo26s_e2e,0-20 wo_occlusion,-0.0047,-0.0256,0.0139
+rfdetrs,yolo26s_e2e,20-40 wo_occlusion,nan,nan,nan
+rfdetrs,yolo26s_e2e,40-60 wo_occlusion,nan,nan,nan
+rfdetrs,yolo26s_e2e,0-20 occlusion,-0.0025,-0.0387,0.0399
+rfdetrs,yolo26s_e2e,20-40 occlusion,-0.1231,-0.3485,0.0477
+rfdetrs,yolo26s_e2e,40-60 occlusion,-0.0078,-0.1523,0.1556
+rfdetrs,yolo26s_e2e,0-20 clutter,0.0399,-0.0415,0.1223
+rfdetrs,yolo26s_e2e,20-40 clutter,0.138,-0.022,0.3033
+rfdetrs,yolo26s_e2e,40-60 clutter,-0.1014,-0.1984,0.1111
+rfdetrs,yolo26s_e2e,0-20 random_background_wo_clutter,0.1712,0.0909,0.2597
+rfdetrs,yolo26s_e2e,20-40 random_background_wo_clutter,-0.25,-0.25,-0.25
+rfdetrs,yolo26s_e2e,40-60 random_background_wo_clutter,nan,nan,nan
+rfdetrs,yolo26s_e2e,0-20 other,-0.1275,-0.2764,-0.0286
+rfdetrs,yolo26s_e2e,20-40 other,-0.197,-0.5,-0.1333
+rfdetrs,yolo26s_e2e,40-60 other,-0.1,-0.1,-0.1
+rfdetrs,yolo26s_nms,0%,0.0011,-0.0405,0.0498
+rfdetrs,yolo26s_nms,all,0.0063,-0.0305,0.0486
+rfdetrs,yolo26s_nms,0-20,-0.0079,-0.0431,0.0343
+rfdetrs,yolo26s_nms,20-40,0.0048,-0.1265,0.135
+rfdetrs,yolo26s_nms,40-60,-0.0351,-0.125,0.0898
+rfdetrs,yolo26s_nms,60-80,0.098,0.0,0.2381
+rfdetrs,yolo26s_nms,80-100,0.0,0.0,0.0
+rfdetrs,yolo26s_nms,truncated,0.0631,-0.0109,0.1407
+rfdetrs,yolo26s_nms,all no clutter,-0.0041,-0.0434,0.0393
+rfdetrs,yolo26s_nms,0-20 no clutter,-0.008,-0.0459,0.0347
+rfdetrs,yolo26s_nms,20-40 no clutter,-0.1978,-0.3394,-0.1032
+rfdetrs,yolo26s_nms,40-60 no clutter,0.0,-0.1005,0.1415
+rfdetrs,yolo26s_nms,0-20 wo_occlusion,-0.0121,-0.0326,0.0052
+rfdetrs,yolo26s_nms,20-40 wo_occlusion,nan,nan,nan
+rfdetrs,yolo26s_nms,40-60 wo_occlusion,nan,nan,nan
+rfdetrs,yolo26s_nms,0-20 occlusion,-0.0229,-0.0545,0.0106
+rfdetrs,yolo26s_nms,20-40 occlusion,-0.2,-0.3815,-0.0832
+rfdetrs,yolo26s_nms,40-60 occlusion,0.0388,-0.0443,0.1633
+rfdetrs,yolo26s_nms,0-20 clutter,-0.0067,-0.0889,0.1028
+rfdetrs,yolo26s_nms,20-40 clutter,0.1039,-0.0661,0.2799
+rfdetrs,yolo26s_nms,40-60 clutter,-0.1159,-0.2308,0.1667
+rfdetrs,yolo26s_nms,0-20 random_background_wo_clutter,0.1117,0.0206,0.2163
+rfdetrs,yolo26s_nms,20-40 random_background_wo_clutter,-0.1667,-0.1667,-0.1667
+rfdetrs,yolo26s_nms,40-60 random_background_wo_clutter,nan,nan,nan
+rfdetrs,yolo26s_nms,0-20 other,-0.1413,-0.2934,-0.0384
+rfdetrs,yolo26s_nms,20-40 other,-0.197,-0.5,-0.0333
+rfdetrs,yolo26s_nms,40-60 other,-0.1667,-0.1667,-0.1333
+yolo26s_e2e,yolo11s,0%,0.1212,0.0576,0.1942
+yolo26s_e2e,yolo11s,all,0.1615,0.0985,0.2293
+yolo26s_e2e,yolo11s,0-20,0.1358,0.074,0.2056
+yolo26s_e2e,yolo11s,20-40,0.2515,0.1391,0.3638
+yolo26s_e2e,yolo11s,40-60,0.1272,0.0594,0.2333
+yolo26s_e2e,yolo11s,60-80,-0.0588,-0.1429,0.0333
+yolo26s_e2e,yolo11s,80-100,0.0,0.0,0.0
+yolo26s_e2e,yolo11s,truncated,0.2442,0.1686,0.3302
+yolo26s_e2e,yolo11s,all no clutter,0.1423,0.0789,0.213
+yolo26s_e2e,yolo11s,0-20 no clutter,0.1253,0.0604,0.1982
+yolo26s_e2e,yolo11s,20-40 no clutter,0.2857,0.1166,0.4696
+yolo26s_e2e,yolo11s,40-60 no clutter,0.0629,0.015,0.1344
+yolo26s_e2e,yolo11s,0-20 wo_occlusion,0.0464,0.0093,0.1104
+yolo26s_e2e,yolo11s,20-40 wo_occlusion,nan,nan,nan
+yolo26s_e2e,yolo11s,40-60 wo_occlusion,nan,nan,nan
+yolo26s_e2e,yolo11s,0-20 occlusion,0.1261,0.0572,0.2115
+yolo26s_e2e,yolo11s,20-40 occlusion,0.3179,0.0753,0.5285
+yolo26s_e2e,yolo11s,40-60 occlusion,0.0543,0.0,0.1429
+yolo26s_e2e,yolo11s,0-20 clutter,0.2261,0.1393,0.303
+yolo26s_e2e,yolo11s,20-40 clutter,0.2348,0.1054,0.3839
+yolo26s_e2e,yolo11s,40-60 clutter,0.2754,0.1242,0.5714
+yolo26s_e2e,yolo11s,0-20 random_background_wo_clutter,0.2252,0.098,0.3418
+yolo26s_e2e,yolo11s,20-40 random_background_wo_clutter,0.6667,0.4167,1.0
+yolo26s_e2e,yolo11s,40-60 random_background_wo_clutter,nan,nan,nan
+yolo26s_e2e,yolo11s,0-20 other,0.0611,0.0018,0.152
+yolo26s_e2e,yolo11s,20-40 other,0.1212,0.0,0.1333
+yolo26s_e2e,yolo11s,40-60 other,0.1,0.1,0.1
+yolo26s_nms,yolo11s,0%,0.1524,0.0799,0.2291
+yolo26s_nms,yolo11s,all,0.1905,0.1236,0.2618
+yolo26s_nms,yolo11s,0-20,0.1651,0.0964,0.2396
+yolo26s_nms,yolo11s,20-40,0.2912,0.1765,0.4112
+yolo26s_nms,yolo11s,40-60,0.114,0.0337,0.2147
+yolo26s_nms,yolo11s,60-80,0.0392,-0.0476,0.0759
+yolo26s_nms,yolo11s,80-100,0.0,0.0,0.0
+yolo26s_nms,yolo11s,truncated,0.2716,0.1943,0.3622
+yolo26s_nms,yolo11s,all no clutter,0.1705,0.0966,0.2465
+yolo26s_nms,yolo11s,0-20 no clutter,0.1525,0.079,0.2292
+yolo26s_nms,yolo11s,20-40 no clutter,0.337,0.1619,0.5046
+yolo26s_nms,yolo11s,40-60 no clutter,0.0377,-0.0053,0.1111
+yolo26s_nms,yolo11s,0-20 wo_occlusion,0.0538,0.0112,0.1235
+yolo26s_nms,yolo11s,20-40 wo_occlusion,nan,nan,nan
+yolo26s_nms,yolo11s,40-60 wo_occlusion,nan,nan,nan
+yolo26s_nms,yolo11s,0-20 occlusion,0.1465,0.0687,0.2392
+yolo26s_nms,yolo11s,20-40 occlusion,0.3949,0.1714,0.5715
+yolo26s_nms,yolo11s,40-60 occlusion,0.0078,-0.0167,0.0572
+yolo26s_nms,yolo11s,0-20 clutter,0.2727,0.1656,0.3584
+yolo26s_nms,yolo11s,20-40 clutter,0.2688,0.1289,0.439
+yolo26s_nms,yolo11s,40-60 clutter,0.2899,0.1274,0.6667
+yolo26s_nms,yolo11s,0-20 random_background_wo_clutter,0.2847,0.1401,0.4036
+yolo26s_nms,yolo11s,20-40 random_background_wo_clutter,0.5833,0.3333,0.9167
+yolo26s_nms,yolo11s,40-60 random_background_wo_clutter,nan,nan,nan
+yolo26s_nms,yolo11s,0-20 other,0.0748,0.0139,0.1672
+yolo26s_nms,yolo11s,20-40 other,0.1212,0.0,0.2424
+yolo26s_nms,yolo11s,40-60 other,0.1667,0.1333,0.1667
+yolo26s_nms,yolo26s_e2e,0%,0.0312,0.0136,0.0484
+yolo26s_nms,yolo26s_e2e,all,0.0289,0.0106,0.0485
+yolo26s_nms,yolo26s_e2e,0-20,0.0292,0.0122,0.046
+yolo26s_nms,yolo26s_e2e,20-40,0.0397,0.0028,0.0876
+yolo26s_nms,yolo26s_e2e,40-60,-0.0132,-0.0785,0.0329
+yolo26s_nms,yolo26s_e2e,60-80,0.098,0.0333,0.1905
+yolo26s_nms,yolo26s_e2e,80-100,0.0,0.0,0.0
+yolo26s_nms,yolo26s_e2e,truncated,0.0274,-0.0016,0.0613
+yolo26s_nms,yolo26s_e2e,all no clutter,0.0282,0.0099,0.0479
+yolo26s_nms,yolo26s_e2e,0-20 no clutter,0.0272,0.0107,0.0443
+yolo26s_nms,yolo26s_e2e,20-40 no clutter,0.0513,-0.0171,0.1256
+yolo26s_nms,yolo26s_e2e,40-60 no clutter,-0.0252,-0.0952,0.0304
+yolo26s_nms,yolo26s_e2e,0-20 wo_occlusion,0.0074,-0.0017,0.0172
+yolo26s_nms,yolo26s_e2e,20-40 wo_occlusion,nan,nan,nan
+yolo26s_nms,yolo26s_e2e,40-60 wo_occlusion,nan,nan,nan
+yolo26s_nms,yolo26s_e2e,0-20 occlusion,0.0204,0.0019,0.0427
+yolo26s_nms,yolo26s_e2e,20-40 occlusion,0.0769,-0.0111,0.1667
+yolo26s_nms,yolo26s_e2e,40-60 occlusion,-0.0465,-0.1176,0.0
+yolo26s_nms,yolo26s_e2e,0-20 clutter,0.0466,0.0121,0.0726
+yolo26s_nms,yolo26s_e2e,20-40 clutter,0.0341,-0.0167,0.0939
+yolo26s_nms,yolo26s_e2e,40-60 clutter,0.0145,-0.1778,0.1111
+yolo26s_nms,yolo26s_e2e,0-20 random_background_wo_clutter,0.0595,0.0131,0.0998
+yolo26s_nms,yolo26s_e2e,20-40 random_background_wo_clutter,-0.0833,-0.0833,-0.0833
+yolo26s_nms,yolo26s_e2e,40-60 random_background_wo_clutter,nan,nan,nan
+yolo26s_nms,yolo26s_e2e,0-20 other,0.0138,0.0034,0.028
+yolo26s_nms,yolo26s_e2e,20-40 other,0.0,-0.1,0.1389
+yolo26s_nms,yolo26s_e2e,40-60 other,0.0667,0.0333,0.0667
+rfdetrs_c1,yolo11s_c1,0%,0.1882,0.1057,0.3351
+rfdetrs_c1,yolo11s_c1,all,0.2227,0.1398,0.3652
+rfdetrs_c1,yolo11s_c1,0-20,0.201,0.1233,0.345
+rfdetrs_c1,yolo11s_c1,20-40,0.2527,0.1216,0.4237
+rfdetrs_c1,yolo11s_c1,40-60,0.1404,0.0296,0.2817
+rfdetrs_c1,yolo11s_c1,60-80,-0.0196,-0.1429,0.1
+rfdetrs_c1,yolo11s_c1,80-100,0.0,0.0,0.0
+rfdetrs_c1,yolo11s_c1,truncated,0.312,0.1844,0.4713
+rfdetrs_c1,yolo11s_c1,all no clutter,0.1897,0.1013,0.3553
+rfdetrs_c1,yolo11s_c1,0-20 no clutter,0.1812,0.0956,0.337
+rfdetrs_c1,yolo11s_c1,20-40 no clutter,0.0623,-0.0528,0.3689
+rfdetrs_c1,yolo11s_c1,40-60 no clutter,0.0629,-0.0145,0.1845
+rfdetrs_c1,yolo11s_c1,0-20 wo_occlusion,0.0021,-0.0082,0.0416
+rfdetrs_c1,yolo11s_c1,20-40 wo_occlusion,nan,nan,nan
+rfdetrs_c1,yolo11s_c1,40-60 wo_occlusion,nan,nan,nan
+rfdetrs_c1,yolo11s_c1,0-20 occlusion,0.1388,0.0544,0.3068
+rfdetrs_c1,yolo11s_c1,20-40 occlusion,0.0821,-0.037,0.4313
+rfdetrs_c1,yolo11s_c1,40-60 occlusion,0.0775,0.0,0.2294
+rfdetrs_c1,yolo11s_c1,0-20 clutter,0.3707,0.2691,0.4875
+rfdetrs_c1,yolo11s_c1,20-40 clutter,0.3459,0.191,0.5219
+rfdetrs_c1,yolo11s_c1,40-60 clutter,0.3188,0.1242,0.75
+rfdetrs_c1,yolo11s_c1,0-20 random_background_wo_clutter,0.4548,0.2921,0.6326
+rfdetrs_c1,yolo11s_c1,20-40 random_background_wo_clutter,0.4167,0.1667,0.5
+rfdetrs_c1,yolo11s_c1,40-60 random_background_wo_clutter,nan,nan,nan
+rfdetrs_c1,yolo11s_c1,0-20 other,0.0502,-0.0127,0.2356
+rfdetrs_c1,yolo11s_c1,20-40 other,-0.0606,-0.1708,0.3333
+rfdetrs_c1,yolo11s_c1,40-60 other,0.0,-0.0333,0.0
+rfdetrs_c1,yolo26s_e2e_c1,0%,0.1884,0.1201,0.2595
+rfdetrs_c1,yolo26s_e2e_c1,all,0.2231,0.1624,0.2925
+rfdetrs_c1,yolo26s_e2e_c1,0-20,0.1982,0.1378,0.2701
+rfdetrs_c1,yolo26s_e2e_c1,20-40,0.225,0.1092,0.3668
+rfdetrs_c1,yolo26s_e2e_c1,40-60,0.1272,0.0345,0.2387
+rfdetrs_c1,yolo26s_e2e_c1,60-80,0.0392,0.0,0.1111
+rfdetrs_c1,yolo26s_e2e_c1,80-100,0.0,0.0,0.0
+rfdetrs_c1,yolo26s_e2e_c1,truncated,0.3323,0.227,0.4184
+rfdetrs_c1,yolo26s_e2e_c1,all no clutter,0.1907,0.1224,0.2655
+rfdetrs_c1,yolo26s_e2e_c1,0-20 no clutter,0.1774,0.1139,0.2543
+rfdetrs_c1,yolo26s_e2e_c1,20-40 no clutter,0.0476,-0.0128,0.1183
+rfdetrs_c1,yolo26s_e2e_c1,40-60 no clutter,0.0629,0.0,0.1837
+rfdetrs_c1,yolo26s_e2e_c1,0-20 wo_occlusion,0.0037,-0.0056,0.0183
+rfdetrs_c1,yolo26s_e2e_c1,20-40 wo_occlusion,nan,nan,nan
+rfdetrs_c1,yolo26s_e2e_c1,40-60 wo_occlusion,nan,nan,nan
+rfdetrs_c1,yolo26s_e2e_c1,0-20 occlusion,0.1095,0.0441,0.2025
+rfdetrs_c1,yolo26s_e2e_c1,20-40 occlusion,0.0667,0.0,0.1302
+rfdetrs_c1,yolo26s_e2e_c1,40-60 occlusion,0.0775,0.0,0.2294
+rfdetrs_c1,yolo26s_e2e_c1,0-20 clutter,0.3766,0.2822,0.4727
+rfdetrs_c1,yolo26s_e2e_c1,20-40 clutter,0.3118,0.1533,0.4962
+rfdetrs_c1,yolo26s_e2e_c1,40-60 clutter,0.2754,0.1875,0.5
+rfdetrs_c1,yolo26s_e2e_c1,0-20 random_background_wo_clutter,0.4937,0.3619,0.6221
+rfdetrs_c1,yolo26s_e2e_c1,20-40 random_background_wo_clutter,0.3333,0.25,0.3333
+rfdetrs_c1,yolo26s_e2e_c1,40-60 random_background_wo_clutter,nan,nan,nan
+rfdetrs_c1,yolo26s_e2e_c1,0-20 other,0.0286,-0.0216,0.0936
+rfdetrs_c1,yolo26s_e2e_c1,20-40 other,-0.0606,-0.1667,0.0333
+rfdetrs_c1,yolo26s_e2e_c1,40-60 other,0.0,0.0,0.0
+rfdetrs_c1,yolo26s_nms_c1,0%,0.189,0.118,0.2595
+rfdetrs_c1,yolo26s_nms_c1,all,0.2304,0.1626,0.2947
+rfdetrs_c1,yolo26s_nms_c1,0-20,0.2001,0.1346,0.268
+rfdetrs_c1,yolo26s_nms_c1,20-40,0.2455,0.1265,0.3775
+rfdetrs_c1,yolo26s_nms_c1,40-60,0.1447,0.0367,0.2636
+rfdetrs_c1,yolo26s_nms_c1,60-80,0.0392,0.0,0.1111
+rfdetrs_c1,yolo26s_nms_c1,80-100,0.0,0.0,0.0
+rfdetrs_c1,yolo26s_nms_c1,truncated,0.356,0.2454,0.435
+rfdetrs_c1,yolo26s_nms_c1,all no clutter,0.1947,0.1216,0.268
+rfdetrs_c1,yolo26s_nms_c1,0-20 no clutter,0.1779,0.109,0.2532
+rfdetrs_c1,yolo26s_nms_c1,20-40 no clutter,0.0659,-0.0091,0.1315
+rfdetrs_c1,yolo26s_nms_c1,40-60 no clutter,0.0629,0.0,0.188
+rfdetrs_c1,yolo26s_nms_c1,0-20 wo_occlusion,0.0,-0.0084,0.0111
+rfdetrs_c1,yolo26s_nms_c1,20-40 wo_occlusion,nan,nan,nan
+rfdetrs_c1,yolo26s_nms_c1,40-60 wo_occlusion,nan,nan,nan
+rfdetrs_c1,yolo26s_nms_c1,0-20 occlusion,0.1162,0.0426,0.2056
+rfdetrs_c1,yolo26s_nms_c1,20-40 occlusion,0.0769,0.0,0.1455
+rfdetrs_c1,yolo26s_nms_c1,40-60 occlusion,0.0775,0.0,0.2294
+rfdetrs_c1,yolo26s_nms_c1,0-20 clutter,0.3907,0.2917,0.4792
+rfdetrs_c1,yolo26s_nms_c1,20-40 clutter,0.3333,0.1708,0.5188
+rfdetrs_c1,yolo26s_nms_c1,40-60 clutter,0.3333,0.2083,0.6389
+rfdetrs_c1,yolo26s_nms_c1,0-20 random_background_wo_clutter,0.4973,0.3623,0.6241
+rfdetrs_c1,yolo26s_nms_c1,20-40 random_background_wo_clutter,0.3333,0.3333,0.3333
+rfdetrs_c1,yolo26s_nms_c1,40-60 random_background_wo_clutter,nan,nan,nan
+rfdetrs_c1,yolo26s_nms_c1,0-20 other,0.0177,-0.0267,0.0713
+rfdetrs_c1,yolo26s_nms_c1,20-40 other,-0.0152,-0.1667,0.0333
+rfdetrs_c1,yolo26s_nms_c1,40-60 other,0.0,0.0,0.0
+yolo26s_e2e_c1,yolo11s_c1,0%,-0.0002,-0.029,0.0863
+yolo26s_e2e_c1,yolo11s_c1,all,-0.0004,-0.0326,0.0928
+yolo26s_e2e_c1,yolo11s_c1,0-20,0.0028,-0.0266,0.0963
+yolo26s_e2e_c1,yolo11s_c1,20-40,0.0277,-0.0448,0.1676
+yolo26s_e2e_c1,yolo11s_c1,40-60,0.0132,-0.0333,0.0641
+yolo26s_e2e_c1,yolo11s_c1,60-80,-0.0588,-0.1429,0.0
+yolo26s_e2e_c1,yolo11s_c1,80-100,0.0,0.0,0.0
+yolo26s_e2e_c1,yolo11s_c1,truncated,-0.0204,-0.07,0.0839
+yolo26s_e2e_c1,yolo11s_c1,all no clutter,-0.001,-0.0337,0.102
+yolo26s_e2e_c1,yolo11s_c1,0-20 no clutter,0.0038,-0.0261,0.1013
+yolo26s_e2e_c1,yolo11s_c1,20-40 no clutter,0.0147,-0.0765,0.2858
+yolo26s_e2e_c1,yolo11s_c1,40-60 no clutter,0.0,-0.0155,0.0037
+yolo26s_e2e_c1,yolo11s_c1,0-20 wo_occlusion,-0.0016,-0.0113,0.0261
+yolo26s_e2e_c1,yolo11s_c1,20-40 wo_occlusion,nan,nan,nan
+yolo26s_e2e_c1,yolo11s_c1,40-60 wo_occlusion,nan,nan,nan
+yolo26s_e2e_c1,yolo11s_c1,0-20 occlusion,0.0292,-0.012,0.1446
+yolo26s_e2e_c1,yolo11s_c1,20-40 occlusion,0.0154,-0.0863,0.3573
+yolo26s_e2e_c1,yolo11s_c1,40-60 occlusion,0.0,0.0,0.0093
+yolo26s_e2e_c1,yolo11s_c1,0-20 clutter,-0.0058,-0.0371,0.0405
+yolo26s_e2e_c1,yolo11s_c1,20-40 clutter,0.0341,-0.0384,0.1272
+yolo26s_e2e_c1,yolo11s_c1,40-60 clutter,0.0435,-0.0833,0.25
+yolo26s_e2e_c1,yolo11s_c1,0-20 random_background_wo_clutter,-0.0389,-0.1043,0.0617
+yolo26s_e2e_c1,yolo11s_c1,20-40 random_background_wo_clutter,0.0833,-0.1667,0.1667
+yolo26s_e2e_c1,yolo11s_c1,40-60 random_background_wo_clutter,nan,nan,nan
+yolo26s_e2e_c1,yolo11s_c1,0-20 other,0.0217,-0.0103,0.1721
+yolo26s_e2e_c1,yolo11s_c1,20-40 other,0.0,-0.0667,0.5
+yolo26s_e2e_c1,yolo11s_c1,40-60 other,0.0,-0.0333,0.0
+yolo26s_nms_c1,yolo11s_c1,0%,-0.0008,-0.027,0.0881
+yolo26s_nms_c1,yolo11s_c1,all,-0.0077,-0.0378,0.0896
+yolo26s_nms_c1,yolo11s_c1,0-20,0.0009,-0.0258,0.099
+yolo26s_nms_c1,yolo11s_c1,20-40,0.0072,-0.043,0.13
+yolo26s_nms_c1,yolo11s_c1,40-60,-0.0044,-0.0451,0.0485
+yolo26s_nms_c1,yolo11s_c1,60-80,-0.0588,-0.1429,0.0
+yolo26s_nms_c1,yolo11s_c1,80-100,0.0,0.0,0.0
+yolo26s_nms_c1,yolo11s_c1,truncated,-0.044,-0.0895,0.0669
+yolo26s_nms_c1,yolo11s_c1,all no clutter,-0.005,-0.0348,0.1023
+yolo26s_nms_c1,yolo11s_c1,0-20 no clutter,0.0033,-0.0239,0.1033
+yolo26s_nms_c1,yolo11s_c1,20-40 no clutter,-0.0037,-0.0722,0.2634
+yolo26s_nms_c1,yolo11s_c1,40-60 no clutter,0.0,-0.0155,0.0
+yolo26s_nms_c1,yolo11s_c1,0-20 wo_occlusion,0.0021,0.0,0.0364
+yolo26s_nms_c1,yolo11s_c1,20-40 wo_occlusion,nan,nan,nan
+yolo26s_nms_c1,yolo11s_c1,40-60 wo_occlusion,nan,nan,nan
+yolo26s_nms_c1,yolo11s_c1,0-20 occlusion,0.0226,-0.0113,0.1418
+yolo26s_nms_c1,yolo11s_c1,20-40 occlusion,0.0051,-0.0728,0.3216
+yolo26s_nms_c1,yolo11s_c1,40-60 occlusion,0.0,0.0,0.0
+yolo26s_nms_c1,yolo11s_c1,0-20 clutter,-0.02,-0.0535,0.0379
+yolo26s_nms_c1,yolo11s_c1,20-40 clutter,0.0125,-0.041,0.0749
+yolo26s_nms_c1,yolo11s_c1,40-60 clutter,-0.0145,-0.1042,0.1303
+yolo26s_nms_c1,yolo11s_c1,0-20 random_background_wo_clutter,-0.0425,-0.1052,0.0559
+yolo26s_nms_c1,yolo11s_c1,20-40 random_background_wo_clutter,0.0833,-0.1667,0.1667
+yolo26s_nms_c1,yolo11s_c1,40-60 random_background_wo_clutter,nan,nan,nan
+yolo26s_nms_c1,yolo11s_c1,0-20 other,0.0325,-0.004,0.1932
+yolo26s_nms_c1,yolo11s_c1,20-40 other,-0.0455,-0.1333,0.5
+yolo26s_nms_c1,yolo11s_c1,40-60 other,0.0,-0.0333,0.0
+yolo26s_nms_c1,yolo26s_e2e_c1,0%,-0.0006,-0.0049,0.0077
+yolo26s_nms_c1,yolo26s_e2e_c1,all,-0.0073,-0.0109,0.0035
+yolo26s_nms_c1,yolo26s_e2e_c1,0-20,-0.0019,-0.0059,0.008
+yolo26s_nms_c1,yolo26s_e2e_c1,20-40,-0.0205,-0.0487,0.0104
+yolo26s_nms_c1,yolo26s_e2e_c1,40-60,-0.0175,-0.037,0.0
+yolo26s_nms_c1,yolo26s_e2e_c1,60-80,0.0,0.0,0.0
+yolo26s_nms_c1,yolo26s_e2e_c1,80-100,0.0,0.0,0.0
+yolo26s_nms_c1,yolo26s_e2e_c1,truncated,-0.0237,-0.0321,-0.0054
+yolo26s_nms_c1,yolo26s_e2e_c1,all no clutter,-0.004,-0.0079,0.0059
+yolo26s_nms_c1,yolo26s_e2e_c1,0-20 no clutter,-0.0005,-0.0049,0.0094
+yolo26s_nms_c1,yolo26s_e2e_c1,20-40 no clutter,-0.0183,-0.0526,0.0344
+yolo26s_nms_c1,yolo26s_e2e_c1,40-60 no clutter,0.0,0.0,0.0
+yolo26s_nms_c1,yolo26s_e2e_c1,0-20 wo_occlusion,0.0037,-0.0018,0.014
+yolo26s_nms_c1,yolo26s_e2e_c1,20-40 wo_occlusion,nan,nan,nan
+yolo26s_nms_c1,yolo26s_e2e_c1,40-60 wo_occlusion,nan,nan,nan
+yolo26s_nms_c1,yolo26s_e2e_c1,0-20 occlusion,-0.0066,-0.0147,0.0115
+yolo26s_nms_c1,yolo26s_e2e_c1,20-40 occlusion,-0.0103,-0.0434,0.0451
+yolo26s_nms_c1,yolo26s_e2e_c1,40-60 occlusion,0.0,0.0,0.0
+yolo26s_nms_c1,yolo26s_e2e_c1,0-20 clutter,-0.0141,-0.0235,0.0025
+yolo26s_nms_c1,yolo26s_e2e_c1,20-40 clutter,-0.0215,-0.0622,0.0049
+yolo26s_nms_c1,yolo26s_e2e_c1,40-60 clutter,-0.058,-0.1333,0.0
+yolo26s_nms_c1,yolo26s_e2e_c1,0-20 random_background_wo_clutter,-0.0036,-0.0101,0.0066
+yolo26s_nms_c1,yolo26s_e2e_c1,20-40 random_background_wo_clutter,0.0,-0.0833,0.0
+yolo26s_nms_c1,yolo26s_e2e_c1,40-60 random_background_wo_clutter,nan,nan,nan
+yolo26s_nms_c1,yolo26s_e2e_c1,0-20 other,0.0108,-0.0018,0.0305
+yolo26s_nms_c1,yolo26s_e2e_c1,20-40 other,-0.0455,-0.1333,0.0333
+yolo26s_nms_c1,yolo26s_e2e_c1,40-60 other,0.0,0.0,0.0
+yolo11s_c1,yolo11s,0%,-0.0455,-0.1376,0.0057
+yolo11s_c1,yolo11s,all,-0.0469,-0.1474,0.0014
+yolo11s_c1,yolo11s,0-20,-0.052,-0.1524,-0.0044
+yolo11s_c1,yolo11s,20-40,-0.0265,-0.1685,0.0787
+yolo11s_c1,yolo11s,40-60,-0.057,-0.138,0.0051
+yolo11s_c1,yolo11s,60-80,0.0,-0.0952,0.0
+yolo11s_c1,yolo11s,80-100,0.0,0.0,0.0
+yolo11s_c1,yolo11s,truncated,-0.0334,-0.1428,0.0432
+yolo11s_c1,yolo11s,all no clutter,-0.0415,-0.1528,0.0105
+yolo11s_c1,yolo11s,0-20 no clutter,-0.0472,-0.1546,0.0025
+yolo11s_c1,yolo11s,20-40 no clutter,-0.022,-0.3648,0.2215
+yolo11s_c1,yolo11s,40-60 no clutter,-0.0566,-0.1601,0.0145
+yolo11s_c1,yolo11s,0-20 wo_occlusion,0.048,-0.0087,0.1164
+yolo11s_c1,yolo11s,20-40 wo_occlusion,nan,nan,nan
+yolo11s_c1,yolo11s,40-60 wo_occlusion,nan,nan,nan
+yolo11s_c1,yolo11s,0-20 occlusion,-0.0094,-0.117,0.0439
+yolo11s_c1,yolo11s,20-40 occlusion,0.0769,-0.314,0.3496
+yolo11s_c1,yolo11s,40-60 occlusion,-0.0698,-0.2,0.0
+yolo11s_c1,yolo11s,0-20 clutter,-0.0939,-0.187,-0.0244
+yolo11s_c1,yolo11s,20-40 clutter,-0.0287,-0.1038,0.0339
+yolo11s_c1,yolo11s,40-60 clutter,-0.058,-0.2222,0.0
+yolo11s_c1,yolo11s,0-20 random_background_wo_clutter,-0.0786,-0.2035,0.0373
+yolo11s_c1,yolo11s,20-40 random_background_wo_clutter,-0.25,-0.3333,0.0833
+yolo11s_c1,yolo11s,40-60 random_background_wo_clutter,nan,nan,nan
+yolo11s_c1,yolo11s,0-20 other,-0.1605,-0.3849,-0.0567
+yolo11s_c1,yolo11s,20-40 other,-0.2727,-0.7277,0.0
+yolo11s_c1,yolo11s,40-60 other,0.0,0.0,0.0333
+yolo26s_e2e_c1,yolo26s_e2e,0%,-0.1669,-0.2324,-0.1036
+yolo26s_e2e_c1,yolo26s_e2e,all,-0.2088,-0.271,-0.1535
+yolo26s_e2e_c1,yolo26s_e2e,0-20,-0.1851,-0.2485,-0.1269
+yolo26s_e2e_c1,yolo26s_e2e,20-40,-0.2503,-0.3737,-0.1444
+yolo26s_e2e_c1,yolo26s_e2e,40-60,-0.1711,-0.2974,-0.0741
+yolo26s_e2e_c1,yolo26s_e2e,60-80,0.0,-0.0333,0.0
+yolo26s_e2e_c1,yolo26s_e2e,80-100,0.0,0.0,0.0
+yolo26s_e2e_c1,yolo26s_e2e,truncated,-0.298,-0.3775,-0.2104
+yolo26s_e2e_c1,yolo26s_e2e,all no clutter,-0.1848,-0.25,-0.1216
+yolo26s_e2e_c1,yolo26s_e2e,0-20 no clutter,-0.1687,-0.2347,-0.1061
+yolo26s_e2e_c1,yolo26s_e2e,20-40 no clutter,-0.293,-0.5278,-0.0993
+yolo26s_e2e_c1,yolo26s_e2e,40-60 no clutter,-0.1195,-0.2667,-0.0152
+yolo26s_e2e_c1,yolo26s_e2e,0-20 wo_occlusion,0.0,-0.0194,0.014
+yolo26s_e2e_c1,yolo26s_e2e,20-40 wo_occlusion,nan,nan,nan
+yolo26s_e2e_c1,yolo26s_e2e,40-60 wo_occlusion,nan,nan,nan
+yolo26s_e2e_c1,yolo26s_e2e,0-20 occlusion,-0.1062,-0.1793,-0.0442
+yolo26s_e2e_c1,yolo26s_e2e,20-40 occlusion,-0.2256,-0.5222,-0.0166
+yolo26s_e2e_c1,yolo26s_e2e,40-60 occlusion,-0.124,-0.3007,0.0
+yolo26s_e2e_c1,yolo26s_e2e,0-20 clutter,-0.3259,-0.4269,-0.2144
+yolo26s_e2e_c1,yolo26s_e2e,20-40 clutter,-0.2294,-0.3889,-0.1085
+yolo26s_e2e_c1,yolo26s_e2e,40-60 clutter,-0.2899,-0.5556,-0.1905
+yolo26s_e2e_c1,yolo26s_e2e,0-20 random_background_wo_clutter,-0.3427,-0.4686,-0.2181
+yolo26s_e2e_c1,yolo26s_e2e,20-40 random_background_wo_clutter,-0.8333,-0.8333,-0.75
+yolo26s_e2e_c1,yolo26s_e2e,40-60 random_background_wo_clutter,nan,nan,nan
+yolo26s_e2e_c1,yolo26s_e2e,0-20 other,-0.1999,-0.3929,-0.0542
+yolo26s_e2e_c1,yolo26s_e2e,20-40 other,-0.3939,-0.7,0.0
+yolo26s_e2e_c1,yolo26s_e2e,40-60 other,-0.1,-0.1,-0.1
+yolo26s_nms_c1,yolo26s_nms,0%,-0.1987,-0.2649,-0.1239
+yolo26s_nms_c1,yolo26s_nms,all,-0.245,-0.3067,-0.1741
+yolo26s_nms_c1,yolo26s_nms,0-20,-0.2162,-0.2797,-0.1457
+yolo26s_nms_c1,yolo26s_nms,20-40,-0.3105,-0.4524,-0.1883
+yolo26s_nms_c1,yolo26s_nms,40-60,-0.1754,-0.2917,-0.0648
+yolo26s_nms_c1,yolo26s_nms,60-80,-0.098,-0.1905,-0.0667
+yolo26s_nms_c1,yolo26s_nms,80-100,0.0,0.0,0.0
+yolo26s_nms_c1,yolo26s_nms,truncated,-0.349,-0.4342,-0.2412
+yolo26s_nms_c1,yolo26s_nms,all no clutter,-0.217,-0.286,-0.1418
+yolo26s_nms_c1,yolo26s_nms,0-20 no clutter,-0.1964,-0.2648,-0.1236
+yolo26s_nms_c1,yolo26s_nms,20-40 no clutter,-0.3626,-0.6146,-0.1506
+yolo26s_nms_c1,yolo26s_nms,40-60 no clutter,-0.0943,-0.2002,0.0
+yolo26s_nms_c1,yolo26s_nms,0-20 wo_occlusion,-0.0037,-0.0179,0.0087
+yolo26s_nms_c1,yolo26s_nms,20-40 wo_occlusion,nan,nan,nan
+yolo26s_nms_c1,yolo26s_nms,40-60 wo_occlusion,nan,nan,nan
+yolo26s_nms_c1,yolo26s_nms,0-20 occlusion,-0.1333,-0.21,-0.0583
+yolo26s_nms_c1,yolo26s_nms,20-40 occlusion,-0.3128,-0.5667,-0.1258
+yolo26s_nms_c1,yolo26s_nms,40-60 occlusion,-0.0775,-0.2106,0.0
+yolo26s_nms_c1,yolo26s_nms,0-20 clutter,-0.3865,-0.488,-0.2546
+yolo26s_nms_c1,yolo26s_nms,20-40 clutter,-0.2849,-0.4445,-0.1431
+yolo26s_nms_c1,yolo26s_nms,40-60 clutter,-0.3623,-0.6667,-0.1447
+yolo26s_nms_c1,yolo26s_nms,0-20 random_background_wo_clutter,-0.4058,-0.528,-0.2644
+yolo26s_nms_c1,yolo26s_nms,20-40 random_background_wo_clutter,-0.75,-0.75,-0.75
+yolo26s_nms_c1,yolo26s_nms,40-60 random_background_wo_clutter,nan,nan,nan
+yolo26s_nms_c1,yolo26s_nms,0-20 other,-0.2029,-0.4094,-0.0583
+yolo26s_nms_c1,yolo26s_nms,20-40 other,-0.4394,-0.94,0.0
+yolo26s_nms_c1,yolo26s_nms,40-60 other,-0.1667,-0.1667,-0.1333
+rfdetrs_c1,rfdetrs,0%,-0.0108,-0.0282,0.0071
+rfdetrs_c1,rfdetrs,all,-0.0209,-0.0379,-0.0022
+rfdetrs_c1,rfdetrs,0-20,-0.0082,-0.0265,0.0099
+rfdetrs_c1,rfdetrs,20-40,-0.0698,-0.1569,0.0269
+rfdetrs_c1,rfdetrs,40-60,0.0044,-0.1048,0.0808
+rfdetrs_c1,rfdetrs,60-80,-0.1569,-0.4286,0.0333
+rfdetrs_c1,rfdetrs,80-100,0.0,0.0,0.0
+rfdetrs_c1,rfdetrs,truncated,-0.0561,-0.0846,-0.0254
+rfdetrs_c1,rfdetrs,all no clutter,-0.0182,-0.0346,0.0003
+rfdetrs_c1,rfdetrs,0-20 no clutter,-0.0105,-0.0284,0.0072
+rfdetrs_c1,rfdetrs,20-40 no clutter,-0.0989,-0.2791,0.0361
+rfdetrs_c1,rfdetrs,40-60 no clutter,-0.0314,-0.1624,0.0513
+rfdetrs_c1,rfdetrs,0-20 wo_occlusion,0.0084,-0.0071,0.0287
+rfdetrs_c1,rfdetrs,20-40 wo_occlusion,nan,nan,nan
+rfdetrs_c1,rfdetrs,40-60 wo_occlusion,nan,nan,nan
+rfdetrs_c1,rfdetrs,0-20 occlusion,0.0058,-0.0125,0.0245
+rfdetrs_c1,rfdetrs,20-40 occlusion,-0.0359,-0.167,0.0882
+rfdetrs_c1,rfdetrs,40-60 occlusion,-0.0388,-0.1902,0.0667
+rfdetrs_c1,rfdetrs,0-20 clutter,0.0108,-0.056,0.0749
+rfdetrs_c1,rfdetrs,20-40 clutter,-0.0556,-0.1656,0.0558
+rfdetrs_c1,rfdetrs,40-60 clutter,0.087,-0.2222,0.25
+rfdetrs_c1,rfdetrs,0-20 random_background_wo_clutter,-0.0202,-0.0709,0.0239
+rfdetrs_c1,rfdetrs,20-40 random_background_wo_clutter,-0.25,-0.25,-0.25
+rfdetrs_c1,rfdetrs,40-60 random_background_wo_clutter,nan,nan,nan
+rfdetrs_c1,rfdetrs,0-20 other,-0.0438,-0.0832,-0.0055
+rfdetrs_c1,rfdetrs,20-40 other,-0.2576,-0.6333,0.3333
+rfdetrs_c1,rfdetrs,40-60 other,0.0,0.0,0.0
