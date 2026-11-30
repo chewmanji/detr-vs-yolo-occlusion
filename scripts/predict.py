@@ -6,7 +6,11 @@ index + 1, so c1 runs always give 1. YOLO26 runs also write pred_test_<a|b>_nms.
 the one-to-many head with NMS (the plain file is the end-to-end head without NMS). Ultralytics NMS uses its
 defaults: IoU 0.7, per class.
 
-Usage: uv run python scripts/predict.py runs/yolo26s_R1_c60_s0 [--test {a,b}] [--data data/d2s_yolo]
+--nms-iou other than 0.7 is the NMS sweep of RQ2 (Plan.md, section 6), for YOLO11 and the one-to-many head of YOLO26.
+It writes pred_iou<IoU>_test_<a|b>.json (YOLO26: ..._nms.json), not pred_test_*.json, so the sweep does not match the
+pred_test_a*.json globs of evaluate.py and analyze.py.
+
+Usage: uv run python scripts/predict.py runs/yolo26s_R1_c60_s0 [--test {a,b}] [--nms-iou 0.5] [--data DIR]
 """
 
 import argparse
@@ -19,6 +23,7 @@ import numpy as np
 IMGSZ = 640
 CONF, MAX_DET = 0.001, 100
 BATCH = 16
+NMS_IOU = 0.7  # the ultralytics default
 
 
 def to_coco(image_id: int, xyxy: np.ndarray, scores: np.ndarray, classes: np.ndarray) -> list[dict[str, Any]]:
@@ -38,15 +43,19 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("run_dir", type=Path, help="a run folder written by train.py")
     ap.add_argument("--test", choices=["a", "b"], default="a")
+    ap.add_argument("--nms-iou", type=float, default=NMS_IOU)
     ap.add_argument("--data", type=Path, default=Path("data/d2s_yolo"))
     args = ap.parse_args()
+    sweep = args.nms_iou != NMS_IOU
 
     gt = json.loads((args.data / f"test_{args.test}_gt.json").read_text())
     ids = {i["file_name"]: i["id"] for i in gt["images"]}
     image_dir = args.data / ("c60/test/images" if args.test == "a" else "test_b/images")  # c1 has the same images
-    plain, with_nms = f"pred_test_{args.test}.json", f"pred_test_{args.test}_nms.json"
+    prefix = f"pred_iou{args.nms_iou}_test_{args.test}" if sweep else f"pred_test_{args.test}"
+    plain, with_nms = f"{prefix}.json", f"{prefix}_nms.json"
     images = [str(image_dir / name) for name in ids]
     model = args.run_dir.name.split("_")[0]
+    assert not (sweep and model == "rfdetrs"), "RF-DETR has no NMS to sweep"
     outputs: dict[str, list[dict[str, Any]]] = {}
 
     if model == "rfdetrs":
@@ -71,6 +80,8 @@ def main() -> None:
         yolo = YOLO(args.run_dir / "weights/last.pt")
         # nms=False selects YOLO26's end-to-end head; None and True its one-to-many head with NMS
         variants = {plain: False, with_nms: True} if model == "yolo26s" else {plain: None}
+        if sweep:  # the end-to-end head has no NMS
+            variants = {name: nms for name, nms in variants.items() if nms is not False}
         for name, nms in variants.items():
             preds = []
             # a folder, not the list of paths: ultralytics loads a list into memory as one batch
@@ -80,6 +91,7 @@ def main() -> None:
                 conf=CONF,
                 max_det=MAX_DET,
                 nms=nms,
+                iou=args.nms_iou,
                 batch=BATCH,
                 stream=True,
                 verbose=False,
