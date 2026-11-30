@@ -106,7 +106,7 @@ Zrobione 15.11: `scripts/generate.py` (`uv run python scripts/generate.py`, ok. 
 - [x] Testy z asercjami: dwa prostokąty o znanym pokryciu dają okluzję 0,5 i oczekiwane ramki; wzmocnienie między jednolitymi obrazami 100 i 50 wynosi 0,5 także tam, gdzie talerz jest zasłonięty; dopasowanie odtwarza znany spadek jasności od środka do brzegu; okluzja w [0; 0,8] i ramki w granicach obrazu w teście B; widoczna część ≥ 5000 px w R2; każda klasa w oświetleniach 0 i 2 w obu pulach. Poza skryptem: etykiety R2 w granicach obrazu, `evaluate.py` z GT testu B podanym jako predykcje daje 1,0.
 - [x] Kontrola wzrokowa: siatka scen testu B z ramkami i procentem okluzji oraz scen R2 z etykietami.
 - [x] `predict.py --test b` zapisuje `pred_test_b*.json`, `evaluate.py` pomija puste grupy (w teście B 80–100% i ucięte), a notebook Kaggle robi predykcję testu B, jeśli dołączona wersja datasetu go zawiera. Sprawdzone na 8 obrazach modelami YOLO bez treningu; ścieżka RF-DETR nieuruchomiona, bo lokalnie nie ma wag.
-- [ ] Wysłanie R2 i testu B na Kaggle (nowa wersja datasetu).
+- [x] Wysłanie R2 i testu B na Kaggle (nowa wersja datasetu z 30.11, 64 662 pliki, nazwy i rozmiary zgodne z lokalnymi).
 - [ ] Szkic rozdziału „Metody" (dane, podział, generator, pomiar okluzji), póki decyzje są świeże.
 
 **Gotowe (M2), gdy:** R2 i test B są na Kaggle, a rozkłady okluzji testów A i B są na wykresie.
