@@ -1,0 +1,209 @@
+a,b,group,diff,lo,hi
+rfdetrs,yolo11s,random all,-0.0007,-0.0233,0.0331
+rfdetrs,yolo11s,random 0-20,0.0176,-0.0152,0.0621
+rfdetrs,yolo11s,random 20-40,-0.0247,-0.0577,0.0167
+rfdetrs,yolo11s,random 40-60,-0.0207,-0.0448,0.0066
+rfdetrs,yolo11s,random 60-80,-0.0132,-0.0257,0.0026
+rfdetrs,yolo11s,iou 0-0.3 same class,0.0292,-0.04,0.1138
+rfdetrs,yolo11s,iou 0-0.3 other class,0.0089,-0.0152,0.0409
+rfdetrs,yolo11s,iou 0.3-0.5 same class,0.0256,-0.0424,0.0851
+rfdetrs,yolo11s,iou 0.3-0.5 other class,-0.0286,-0.0539,0.0058
+rfdetrs,yolo11s,iou 0.5-0.7 same class,0.0124,-0.0256,0.0579
+rfdetrs,yolo11s,iou 0.5-0.7 other class,-0.0228,-0.058,0.0317
+rfdetrs,yolo11s,iou >0.7 same class,0.0238,-0.0255,0.0724
+rfdetrs,yolo11s,iou >0.7 other class,0.0193,-0.0423,0.0853
+rfdetrs,yolo26s_e2e,random all,0.0134,-0.0121,0.0327
+rfdetrs,yolo26s_e2e,random 0-20,0.0184,-0.0205,0.0479
+rfdetrs,yolo26s_e2e,random 20-40,0.0199,-0.0165,0.05
+rfdetrs,yolo26s_e2e,random 40-60,0.0026,-0.0196,0.0308
+rfdetrs,yolo26s_e2e,random 60-80,0.005,-0.0084,0.0159
+rfdetrs,yolo26s_e2e,iou 0-0.3 same class,-0.0511,-0.1447,0.0439
+rfdetrs,yolo26s_e2e,iou 0-0.3 other class,0.0149,-0.0136,0.0352
+rfdetrs,yolo26s_e2e,iou 0.3-0.5 same class,-0.0192,-0.0941,0.0343
+rfdetrs,yolo26s_e2e,iou 0.3-0.5 other class,0.0038,-0.0198,0.0279
+rfdetrs,yolo26s_e2e,iou 0.5-0.7 same class,0.0341,-0.0084,0.0726
+rfdetrs,yolo26s_e2e,iou 0.5-0.7 other class,0.0406,0.004,0.0725
+rfdetrs,yolo26s_e2e,iou >0.7 same class,0.0476,0.0,0.0903
+rfdetrs,yolo26s_e2e,iou >0.7 other class,0.0617,0.0099,0.1123
+rfdetrs,yolo26s_nms,random all,-0.0509,-0.0774,-0.0256
+rfdetrs,yolo26s_nms,random 0-20,-0.0813,-0.1206,-0.047
+rfdetrs,yolo26s_nms,random 20-40,-0.0427,-0.0809,-0.0082
+rfdetrs,yolo26s_nms,random 40-60,-0.0242,-0.048,0.0016
+rfdetrs,yolo26s_nms,random 60-80,-0.0044,-0.0186,0.0082
+rfdetrs,yolo26s_nms,iou 0-0.3 same class,-0.146,-0.2242,-0.0602
+rfdetrs,yolo26s_nms,iou 0-0.3 other class,-0.0651,-0.0952,-0.039
+rfdetrs,yolo26s_nms,iou 0.3-0.5 same class,-0.0897,-0.1691,-0.0287
+rfdetrs,yolo26s_nms,iou 0.3-0.5 other class,-0.0227,-0.0503,0.0
+rfdetrs,yolo26s_nms,iou 0.5-0.7 same class,-0.0232,-0.0702,0.0158
+rfdetrs,yolo26s_nms,iou 0.5-0.7 other class,-0.0068,-0.0477,0.03
+rfdetrs,yolo26s_nms,iou >0.7 same class,-0.0073,-0.0589,0.0321
+rfdetrs,yolo26s_nms,iou >0.7 other class,-0.0154,-0.0784,0.043
+yolo26s_e2e,yolo11s,random all,-0.014,-0.0389,0.0256
+yolo26s_e2e,yolo11s,random 0-20,-0.0008,-0.0332,0.0527
+yolo26s_e2e,yolo11s,random 20-40,-0.0446,-0.0769,0.0068
+yolo26s_e2e,yolo11s,random 40-60,-0.0233,-0.0518,0.0042
+yolo26s_e2e,yolo11s,random 60-80,-0.0182,-0.0314,0.0006
+yolo26s_e2e,yolo11s,iou 0-0.3 same class,0.0803,-0.0067,0.1691
+yolo26s_e2e,yolo11s,iou 0-0.3 other class,-0.006,-0.0318,0.0327
+yolo26s_e2e,yolo11s,iou 0.3-0.5 same class,0.0449,-0.0109,0.1049
+yolo26s_e2e,yolo11s,iou 0.3-0.5 other class,-0.0324,-0.0599,0.0066
+yolo26s_e2e,yolo11s,iou 0.5-0.7 same class,-0.0217,-0.0662,0.0322
+yolo26s_e2e,yolo11s,iou 0.5-0.7 other class,-0.0635,-0.1034,-0.0049
+yolo26s_e2e,yolo11s,iou >0.7 same class,-0.0238,-0.0739,0.0289
+yolo26s_e2e,yolo11s,iou >0.7 other class,-0.0424,-0.1055,0.0229
+yolo26s_nms,yolo11s,random all,0.0502,0.0203,0.0859
+yolo26s_nms,yolo11s,random 0-20,0.0989,0.0607,0.1507
+yolo26s_nms,yolo11s,random 20-40,0.018,-0.0178,0.0692
+yolo26s_nms,yolo11s,random 40-60,0.0035,-0.0239,0.032
+yolo26s_nms,yolo11s,random 60-80,-0.0088,-0.0238,0.0083
+yolo26s_nms,yolo11s,iou 0-0.3 same class,0.1752,0.1007,0.2629
+yolo26s_nms,yolo11s,iou 0-0.3 other class,0.074,0.044,0.1099
+yolo26s_nms,yolo11s,iou 0.3-0.5 same class,0.1154,0.0577,0.1871
+yolo26s_nms,yolo11s,iou 0.3-0.5 other class,-0.0059,-0.0313,0.0327
+yolo26s_nms,yolo11s,iou 0.5-0.7 same class,0.0356,-0.003,0.0898
+yolo26s_nms,yolo11s,iou 0.5-0.7 other class,-0.0161,-0.06,0.0418
+yolo26s_nms,yolo11s,iou >0.7 same class,0.0311,-0.0146,0.0852
+yolo26s_nms,yolo11s,iou >0.7 other class,0.0347,-0.0259,0.1105
+yolo26s_nms,yolo26s_e2e,random all,0.0643,0.0446,0.0815
+yolo26s_nms,yolo26s_e2e,random 0-20,0.0997,0.0719,0.1236
+yolo26s_nms,yolo26s_e2e,random 20-40,0.0626,0.0354,0.0884
+yolo26s_nms,yolo26s_e2e,random 40-60,0.0267,0.0113,0.0456
+yolo26s_nms,yolo26s_e2e,random 60-80,0.0094,-0.0013,0.0183
+yolo26s_nms,yolo26s_e2e,iou 0-0.3 same class,0.0949,0.0317,0.1585
+yolo26s_nms,yolo26s_e2e,iou 0-0.3 other class,0.08,0.0577,0.0982
+yolo26s_nms,yolo26s_e2e,iou 0.3-0.5 same class,0.0705,0.0286,0.121
+yolo26s_nms,yolo26s_e2e,iou 0.3-0.5 other class,0.0265,0.0119,0.0475
+yolo26s_nms,yolo26s_e2e,iou 0.5-0.7 same class,0.0573,0.0255,0.0919
+yolo26s_nms,yolo26s_e2e,iou 0.5-0.7 other class,0.0474,0.0221,0.0756
+yolo26s_nms,yolo26s_e2e,iou >0.7 same class,0.0549,0.0224,0.0919
+yolo26s_nms,yolo26s_e2e,iou >0.7 other class,0.0771,0.0392,0.1235
+rfdetrs_R2,yolo11s_R2,random all,0.0082,0.0007,0.0198
+rfdetrs_R2,yolo11s_R2,random 0-20,0.0003,-0.0037,0.0046
+rfdetrs_R2,yolo11s_R2,random 20-40,0.0019,-0.0081,0.012
+rfdetrs_R2,yolo11s_R2,random 40-60,0.0052,-0.0103,0.0242
+rfdetrs_R2,yolo11s_R2,random 60-80,0.0333,0.0105,0.07
+rfdetrs_R2,yolo11s_R2,iou 0-0.3 same class,-0.0146,-0.0738,0.0451
+rfdetrs_R2,yolo11s_R2,iou 0-0.3 other class,0.0064,0.0007,0.0168
+rfdetrs_R2,yolo11s_R2,iou 0.3-0.5 same class,0.0192,-0.0365,0.0902
+rfdetrs_R2,yolo11s_R2,iou 0.3-0.5 other class,0.0222,0.0047,0.0393
+rfdetrs_R2,yolo11s_R2,iou 0.5-0.7 same class,-0.0108,-0.0455,0.0288
+rfdetrs_R2,yolo11s_R2,iou 0.5-0.7 other class,0.0169,-0.005,0.0504
+rfdetrs_R2,yolo11s_R2,iou >0.7 same class,0.0568,0.0177,0.1121
+rfdetrs_R2,yolo11s_R2,iou >0.7 other class,0.0231,-0.0127,0.0623
+rfdetrs_R2,yolo26s_e2e_R2,random all,0.0684,0.0531,0.0849
+rfdetrs_R2,yolo26s_e2e_R2,random 0-20,0.0321,0.0232,0.0424
+rfdetrs_R2,yolo26s_e2e_R2,random 20-40,0.0541,0.0368,0.0764
+rfdetrs_R2,yolo26s_e2e_R2,random 40-60,0.0742,0.0502,0.1043
+rfdetrs_R2,yolo26s_e2e_R2,random 60-80,0.1589,0.123,0.2
+rfdetrs_R2,yolo26s_e2e_R2,iou 0-0.3 same class,0.0511,-0.0078,0.1301
+rfdetrs_R2,yolo26s_e2e_R2,iou 0-0.3 other class,0.0561,0.0434,0.0728
+rfdetrs_R2,yolo26s_e2e_R2,iou 0.3-0.5 same class,0.1282,0.0599,0.2164
+rfdetrs_R2,yolo26s_e2e_R2,iou 0.3-0.5 other class,0.0984,0.0736,0.1192
+rfdetrs_R2,yolo26s_e2e_R2,iou 0.5-0.7 same class,0.0697,0.0245,0.1187
+rfdetrs_R2,yolo26s_e2e_R2,iou 0.5-0.7 other class,0.1455,0.1117,0.1885
+rfdetrs_R2,yolo26s_e2e_R2,iou >0.7 same class,0.0733,0.0298,0.1309
+rfdetrs_R2,yolo26s_e2e_R2,iou >0.7 other class,0.1291,0.0827,0.1854
+rfdetrs_R2,yolo26s_nms_R2,random all,0.0144,0.0038,0.0289
+rfdetrs_R2,yolo26s_nms_R2,random 0-20,0.0056,-0.0003,0.0127
+rfdetrs_R2,yolo26s_nms_R2,random 20-40,0.0104,-0.0027,0.0215
+rfdetrs_R2,yolo26s_nms_R2,random 40-60,0.0095,-0.0061,0.0302
+rfdetrs_R2,yolo26s_nms_R2,random 60-80,0.0415,0.0129,0.0838
+rfdetrs_R2,yolo26s_nms_R2,iou 0-0.3 same class,-0.0438,-0.1138,0.0214
+rfdetrs_R2,yolo26s_nms_R2,iou 0-0.3 other class,0.0142,0.0054,0.0264
+rfdetrs_R2,yolo26s_nms_R2,iou 0.3-0.5 same class,0.0321,-0.0211,0.0966
+rfdetrs_R2,yolo26s_nms_R2,iou 0.3-0.5 other class,0.0297,0.0094,0.0473
+rfdetrs_R2,yolo26s_nms_R2,iou 0.5-0.7 same class,0.0,-0.0325,0.0454
+rfdetrs_R2,yolo26s_nms_R2,iou 0.5-0.7 other class,0.0431,0.0161,0.0814
+rfdetrs_R2,yolo26s_nms_R2,iou >0.7 same class,0.0549,0.0106,0.1163
+rfdetrs_R2,yolo26s_nms_R2,iou >0.7 other class,0.0617,0.016,0.0989
+yolo26s_e2e_R2,yolo11s_R2,random all,-0.0602,-0.0729,-0.0459
+yolo26s_e2e_R2,yolo11s_R2,random 0-20,-0.0318,-0.0413,-0.0231
+yolo26s_e2e_R2,yolo11s_R2,random 20-40,-0.0522,-0.0725,-0.0374
+yolo26s_e2e_R2,yolo11s_R2,random 40-60,-0.069,-0.0925,-0.0483
+yolo26s_e2e_R2,yolo11s_R2,random 60-80,-0.1256,-0.1586,-0.0881
+yolo26s_e2e_R2,yolo11s_R2,iou 0-0.3 same class,-0.0657,-0.1375,-0.0072
+yolo26s_e2e_R2,yolo11s_R2,iou 0-0.3 other class,-0.0498,-0.0619,-0.0375
+yolo26s_e2e_R2,yolo11s_R2,iou 0.3-0.5 same class,-0.109,-0.1773,-0.0389
+yolo26s_e2e_R2,yolo11s_R2,iou 0.3-0.5 other class,-0.0762,-0.0969,-0.0538
+yolo26s_e2e_R2,yolo11s_R2,iou 0.5-0.7 same class,-0.0805,-0.1257,-0.0365
+yolo26s_e2e_R2,yolo11s_R2,iou 0.5-0.7 other class,-0.1286,-0.1645,-0.0941
+yolo26s_e2e_R2,yolo11s_R2,iou >0.7 same class,-0.0165,-0.0699,0.0405
+yolo26s_e2e_R2,yolo11s_R2,iou >0.7 other class,-0.106,-0.1536,-0.0635
+yolo26s_nms_R2,yolo11s_R2,random all,-0.0062,-0.0141,0.0029
+yolo26s_nms_R2,yolo11s_R2,random 0-20,-0.0053,-0.0102,-0.0008
+yolo26s_nms_R2,yolo11s_R2,random 20-40,-0.0085,-0.0176,0.002
+yolo26s_nms_R2,yolo11s_R2,random 40-60,-0.0043,-0.0199,0.0106
+yolo26s_nms_R2,yolo11s_R2,random 60-80,-0.0082,-0.0331,0.0208
+yolo26s_nms_R2,yolo11s_R2,iou 0-0.3 same class,0.0292,-0.0249,0.0894
+yolo26s_nms_R2,yolo11s_R2,iou 0-0.3 other class,-0.0079,-0.0147,0.0002
+yolo26s_nms_R2,yolo11s_R2,iou 0.3-0.5 same class,-0.0128,-0.0701,0.0432
+yolo26s_nms_R2,yolo11s_R2,iou 0.3-0.5 other class,-0.0076,-0.0235,0.011
+yolo26s_nms_R2,yolo11s_R2,iou 0.5-0.7 same class,-0.0108,-0.0476,0.0184
+yolo26s_nms_R2,yolo11s_R2,iou 0.5-0.7 other class,-0.0262,-0.0506,-0.0008
+yolo26s_nms_R2,yolo11s_R2,iou >0.7 same class,0.0018,-0.0403,0.0496
+yolo26s_nms_R2,yolo11s_R2,iou >0.7 other class,-0.0385,-0.0714,0.0
+yolo26s_nms_R2,yolo26s_e2e_R2,random all,0.0539,0.0437,0.0652
+yolo26s_nms_R2,yolo26s_e2e_R2,random 0-20,0.0265,0.0194,0.0339
+yolo26s_nms_R2,yolo26s_e2e_R2,random 20-40,0.0436,0.031,0.0629
+yolo26s_nms_R2,yolo26s_e2e_R2,random 40-60,0.0647,0.0474,0.0846
+yolo26s_nms_R2,yolo26s_e2e_R2,random 60-80,0.1175,0.0897,0.1485
+yolo26s_nms_R2,yolo26s_e2e_R2,iou 0-0.3 same class,0.0949,0.047,0.1725
+yolo26s_nms_R2,yolo26s_e2e_R2,iou 0-0.3 other class,0.0419,0.0329,0.0525
+yolo26s_nms_R2,yolo26s_e2e_R2,iou 0.3-0.5 same class,0.0962,0.0353,0.1558
+yolo26s_nms_R2,yolo26s_e2e_R2,iou 0.3-0.5 other class,0.0686,0.0522,0.0871
+yolo26s_nms_R2,yolo26s_e2e_R2,iou 0.5-0.7 same class,0.0697,0.035,0.1007
+yolo26s_nms_R2,yolo26s_e2e_R2,iou 0.5-0.7 other class,0.1024,0.077,0.1349
+yolo26s_nms_R2,yolo26s_e2e_R2,iou >0.7 same class,0.0183,-0.0277,0.0699
+yolo26s_nms_R2,yolo26s_e2e_R2,iou >0.7 other class,0.0674,0.036,0.117
+yolo11s_R2,yolo11s,random all,0.768,0.7437,0.8033
+yolo11s_R2,yolo11s,random 0-20,0.6953,0.6644,0.7438
+yolo11s_R2,yolo11s,random 20-40,0.8131,0.7842,0.8574
+yolo11s_R2,yolo11s,random 40-60,0.8723,0.8444,0.902
+yolo11s_R2,yolo11s,random 60-80,0.8329,0.7894,0.8658
+yolo11s_R2,yolo11s,iou 0-0.3 same class,0.7299,0.6591,0.8148
+yolo11s_R2,yolo11s,iou 0-0.3 other class,0.7411,0.7166,0.775
+yolo11s_R2,yolo11s,iou 0.3-0.5 same class,0.7372,0.6568,0.8088
+yolo11s_R2,yolo11s,iou 0.3-0.5 other class,0.7973,0.766,0.8388
+yolo11s_R2,yolo11s,iou 0.5-0.7 same class,0.6331,0.5807,0.6907
+yolo11s_R2,yolo11s,iou 0.5-0.7 other class,0.7166,0.6671,0.7765
+yolo11s_R2,yolo11s,iou >0.7 same class,0.4799,0.4078,0.5526
+yolo11s_R2,yolo11s,iou >0.7 other class,0.6667,0.5956,0.7382
+yolo26s_e2e_R2,yolo26s_e2e,random all,0.7218,0.6932,0.7452
+yolo26s_e2e_R2,yolo26s_e2e,random 0-20,0.6643,0.6289,0.691
+yolo26s_e2e_R2,yolo26s_e2e,random 20-40,0.8055,0.7687,0.8371
+yolo26s_e2e_R2,yolo26s_e2e,random 40-60,0.8266,0.7939,0.8571
+yolo26s_e2e_R2,yolo26s_e2e,random 60-80,0.7255,0.6817,0.7681
+yolo26s_e2e_R2,yolo26s_e2e,iou 0-0.3 same class,0.5839,0.4783,0.6771
+yolo26s_e2e_R2,yolo26s_e2e,iou 0-0.3 other class,0.6973,0.6655,0.7202
+yolo26s_e2e_R2,yolo26s_e2e,iou 0.3-0.5 same class,0.5833,0.5,0.661
+yolo26s_e2e_R2,yolo26s_e2e,iou 0.3-0.5 other class,0.7535,0.7251,0.7858
+yolo26s_e2e_R2,yolo26s_e2e,iou 0.5-0.7 same class,0.5743,0.508,0.6305
+yolo26s_e2e_R2,yolo26s_e2e,iou 0.5-0.7 other class,0.6514,0.597,0.6968
+yolo26s_e2e_R2,yolo26s_e2e,iou >0.7 same class,0.4872,0.4271,0.5402
+yolo26s_e2e_R2,yolo26s_e2e,iou >0.7 other class,0.6031,0.5295,0.6628
+yolo26s_nms_R2,yolo26s_nms,random all,0.7115,0.6833,0.7411
+yolo26s_nms_R2,yolo26s_nms,random 0-20,0.591,0.5509,0.6282
+yolo26s_nms_R2,yolo26s_nms,random 20-40,0.7865,0.7522,0.8244
+yolo26s_nms_R2,yolo26s_nms,random 40-60,0.8645,0.8354,0.8899
+yolo26s_nms_R2,yolo26s_nms,random 60-80,0.8335,0.7856,0.8682
+yolo26s_nms_R2,yolo26s_nms,iou 0-0.3 same class,0.5839,0.496,0.6792
+yolo26s_nms_R2,yolo26s_nms,iou 0-0.3 other class,0.6592,0.6315,0.6892
+yolo26s_nms_R2,yolo26s_nms,iou 0.3-0.5 same class,0.609,0.5159,0.6965
+yolo26s_nms_R2,yolo26s_nms,iou 0.3-0.5 other class,0.7957,0.7661,0.8252
+yolo26s_nms_R2,yolo26s_nms,iou 0.5-0.7 same class,0.5867,0.5249,0.6304
+yolo26s_nms_R2,yolo26s_nms,iou 0.5-0.7 other class,0.7064,0.6572,0.7492
+yolo26s_nms_R2,yolo26s_nms,iou >0.7 same class,0.4505,0.3781,0.514
+yolo26s_nms_R2,yolo26s_nms,iou >0.7 other class,0.5934,0.5223,0.6617
+rfdetrs_R2,rfdetrs,random all,0.7768,0.761,0.7986
+rfdetrs_R2,rfdetrs,random 0-20,0.6779,0.6538,0.7088
+rfdetrs_R2,rfdetrs,random 20-40,0.8397,0.816,0.8673
+rfdetrs_R2,rfdetrs,random 40-60,0.8982,0.8777,0.9177
+rfdetrs_R2,rfdetrs,random 60-80,0.8794,0.8597,0.9068
+rfdetrs_R2,rfdetrs,iou 0-0.3 same class,0.6861,0.6055,0.771
+rfdetrs_R2,rfdetrs,iou 0-0.3 other class,0.7385,0.721,0.7611
+rfdetrs_R2,rfdetrs,iou 0.3-0.5 same class,0.7308,0.6614,0.8167
+rfdetrs_R2,rfdetrs,iou 0.3-0.5 other class,0.8481,0.8259,0.8697
+rfdetrs_R2,rfdetrs,iou 0.5-0.7 same class,0.6099,0.5706,0.6509
+rfdetrs_R2,rfdetrs,iou 0.5-0.7 other class,0.7563,0.7277,0.7867
+rfdetrs_R2,rfdetrs,iou >0.7 same class,0.5128,0.463,0.5741
+rfdetrs_R2,rfdetrs,iou >0.7 other class,0.6705,0.6229,0.7193
